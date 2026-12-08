@@ -1,7 +1,0 @@
-pyproject.toml
-usefultools/__init__.py
-usefultools.egg-info/PKG-INFO
-usefultools.egg-info/SOURCES.txt
-usefultools.egg-info/dependency_links.txt
-usefultools.egg-info/requires.txt
-usefultools.egg-info/top_level.txt
