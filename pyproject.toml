@@ -9,7 +9,7 @@ description = "Small utility helpers for Python: numbers, strings, containers"
 readme = "README.md"
 requires-python = ">=3.8"
 license = {text = "MIT"}
-authors = [{name = "Your Name"}]
+authors = [{name = "TOYTTQE"}]
 keywords = ["utilities", "helpers", "tools"]
 classifiers = [
 	"Programming Language :: Python :: 3",
@@ -19,8 +19,8 @@ classifiers = [
 dependencies = ["numpy"]
 
 [project.urls]
-Homepage = "https://github.com/yourname/usefultools"
-Repository = "https://github.com/yourname/usefultools"
+Homepage = "https://github.com/TOYTTQE/usefultools"
+Repository = "https://github.com/TOYTTQE/usefultools"
 
 [tool.setuptools]
 packages = ["usefultools"]
